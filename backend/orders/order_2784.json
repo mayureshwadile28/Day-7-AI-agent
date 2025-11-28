@@ -1,0 +1,36 @@
+{
+  "order_id": "2784",
+  "customer_name": "Steve",
+  "timestamp": "2025-11-28T19:22:36.221539",
+  "cart": {
+    "items": [
+      {
+        "id": "chips_potato",
+        "name": "Potato Chips",
+        "price": 40.0,
+        "quantity": 1,
+        "total": 40.0,
+        "notes": "bag"
+      },
+      {
+        "id": "cookies_chocolate_chip",
+        "name": "Chocolate Chip Cookies",
+        "price": 80.0,
+        "quantity": 2,
+        "total": 160.0,
+        "notes": "bottle"
+      },
+      {
+        "id": "eggs_dozen",
+        "name": "Eggs (Dozen)",
+        "price": 90.0,
+        "quantity": 1,
+        "total": 90.0,
+        "notes": "unit"
+      }
+    ],
+    "total_price": 290.0
+  },
+  "order_type": "mixed",
+  "status": "received"
+}

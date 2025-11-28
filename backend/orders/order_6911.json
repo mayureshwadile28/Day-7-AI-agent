@@ -1,0 +1,36 @@
+{
+  "order_id": "6911",
+  "customer_name": "Alex",
+  "timestamp": "2025-11-28T19:36:08.318382",
+  "cart": {
+    "items": [
+      {
+        "id": "peanut_butter",
+        "name": "Peanut Butter",
+        "price": 180.0,
+        "quantity": 2,
+        "total": 360.0,
+        "notes": ""
+      },
+      {
+        "id": "pasta_sauce_marinara",
+        "name": "Marinara Sauce",
+        "price": 200.0,
+        "quantity": 1,
+        "total": 200.0,
+        "notes": "reduced quantity for budget"
+      },
+      {
+        "id": "pasta_spaghetti",
+        "name": "Spaghetti Pasta",
+        "price": 150.0,
+        "quantity": 2,
+        "total": 300.0,
+        "notes": "reduced quantity for budget"
+      }
+    ],
+    "total_price": 860.0
+  },
+  "order_type": "grocery",
+  "status": "received"
+}

@@ -1,0 +1,34 @@
+{
+    "recipes": [
+        {
+            "name": "peanut butter sandwich",
+            "ingredients": [
+                "bread_whole_wheat",
+                "peanut_butter",
+                "jelly_grape"
+            ]
+        },
+        {
+            "name": "pasta",
+            "ingredients": [
+                "pasta_spaghetti",
+                "pasta_sauce_marinara"
+            ]
+        },
+        {
+            "name": "grilled cheese",
+            "ingredients": [
+                "bread_whole_wheat",
+                "cheese_cheddar"
+            ]
+        },
+        {
+            "name": "breakfast",
+            "ingredients": [
+                "eggs_dozen",
+                "milk_whole",
+                "bread_whole_wheat"
+            ]
+        }
+    ]
+}

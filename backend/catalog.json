@@ -1,0 +1,187 @@
+{
+  "categories": [
+    {
+      "name": "Groceries",
+      "items": [
+        {
+          "id": "bread_whole_wheat",
+          "name": "Whole Wheat Bread",
+          "price": 50.0,
+          "tags": [
+            "vegan",
+            "bakery"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "milk_whole",
+          "name": "Whole Milk",
+          "price": 70.0,
+          "tags": [
+            "dairy",
+            "gluten-free"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "eggs_dozen",
+          "name": "Eggs (Dozen)",
+          "price": 90.0,
+          "tags": [
+            "dairy",
+            "gluten-free"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "peanut_butter",
+          "name": "Peanut Butter",
+          "price": 180.0,
+          "tags": [
+            "pantry",
+            "vegan",
+            "gluten-free"
+          ],
+          "stock": 19
+        },
+        {
+          "id": "jelly_grape",
+          "name": "Grape Jelly",
+          "price": 120.0,
+          "tags": [
+            "pantry",
+            "vegan",
+            "gluten-free"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "pasta_spaghetti",
+          "name": "Spaghetti Pasta",
+          "price": 150.0,
+          "tags": [
+            "pantry",
+            "vegan"
+          ],
+          "stock": 10
+        },
+        {
+          "id": "pasta_sauce_marinara",
+          "name": "Marinara Sauce",
+          "price": 200.0,
+          "tags": [
+            "pantry",
+            "vegan",
+            "gluten-free"
+          ],
+          "stock": 13
+        },
+        {
+          "id": "cheese_cheddar",
+          "name": "Cheddar Cheese",
+          "price": 250.0,
+          "tags": [
+            "dairy",
+            "gluten-free"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "chicken_breast",
+          "name": "Chicken Breast",
+          "price": 320.0,
+          "tags": [
+            "non-veg",
+            "protein",
+            "gluten-free"
+          ],
+          "stock": 15
+        },
+        {
+          "id": "fish_salmon",
+          "name": "Salmon Fish",
+          "price": 450.0,
+          "tags": [
+            "non-veg",
+            "seafood",
+            "protein",
+            "gluten-free"
+          ],
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "name": "Snacks",
+      "items": [
+        {
+          "id": "chips_potato",
+          "name": "Potato Chips",
+          "price": 40.0,
+          "tags": [
+            "snack",
+            "vegan",
+            "gluten-free"
+          ],
+          "stock": 15
+        },
+        {
+          "id": "cookies_chocolate_chip",
+          "name": "Chocolate Chip Cookies",
+          "price": 80.0,
+          "tags": [
+            "snack",
+            "bakery"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "soda_cola",
+          "name": "Cola",
+          "price": 40.0,
+          "tags": [
+            "beverage",
+            "vegan",
+            "gluten-free"
+          ],
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "name": "Prepared Food",
+      "items": [
+        {
+          "id": "pizza_pepperoni",
+          "name": "Pepperoni Pizza",
+          "price": 450.0,
+          "tags": [
+            "frozen",
+            "non-veg"
+          ],
+          "stock": 20
+        },
+        {
+          "id": "sandwich_turkey",
+          "name": "Turkey Sandwich",
+          "price": 180.0,
+          "tags": [
+            "fresh",
+            "non-veg"
+          ],
+          "stock": 19
+        },
+        {
+          "id": "salad_caesar",
+          "name": "Caesar Salad",
+          "price": 220.0,
+          "tags": [
+            "fresh",
+            "vegan"
+          ],
+          "stock": 20
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "order_id": "1184",
+  "customer_name": "John",
+  "timestamp": "2025-11-28T19:11:22.084006",
+  "cart": {
+    "items": [
+      {
+        "id": "milk_whole",
+        "name": "Whole Milk",
+        "price": 70.0,
+        "quantity": 1,
+        "total": 70.0,
+        "notes": "bottle"
+      }
+    ],
+    "total_price": 70.0
+  },
+  "order_type": "grocery",
+  "status": "received"
+}
